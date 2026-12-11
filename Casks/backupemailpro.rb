@@ -1,6 +1,6 @@
 cask "backupemailpro" do
-  version "1.0.0"
-  sha256 "cda7a2007709e8039ee4296d4f87292551a2508c083738764a7d25a1c37273fb"
+  version "1.0.1"
+  sha256 "1046044edbc19655a5a68b1dc70cd8f12e4817beb9170360e9a196ab31915118"
 
   url "https://github.com/ant-io/backup-email-pro-releases/releases/download/v#{version}/BackupEmailPro-#{version}-universal.dmg"
   name "BackupEmailPro"
