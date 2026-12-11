@@ -7,7 +7,7 @@ cask "backupemailpro" do
   desc "Zero-knowledge, post-quantum encrypted email backup and search"
   homepage "https://backupemailpro.com/"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "BackupEmailPro.app"
 
